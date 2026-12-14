@@ -9,7 +9,7 @@ Make your customers feel at home on your store, invite them to sign in!
 
 ## Compatibility
 
-PrestaShop: `1.7.1.0` or later
+PrestaShop: `8.2.0` or later
 
 ## Reporting issues
 
